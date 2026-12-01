@@ -92,6 +92,7 @@
 - [Leadsets GTM Skills](https://github.com/leadsets/leadsets-skills) - Open-source (MIT) agent skills for building prospect lists, enriching and verifying contacts, and researching accounts with Unlimited B2B Contact Data; free 1,000-record tier, paid plans from $29/mo (fair-use rate limits apply).
 - [LinkedIn People Search API](https://apify.com/johnvc/linkedin-people-search-api) - Hosted Apify API that searches public LinkedIn profiles by name, job title, company, school or location and returns them as JSON; paid per result.
 - [Google Maps Places Scraper](https://apify.com/johnvc/google-maps-places-api) - Hosted Apify scraper that pulls Google Maps business listings (name, address, phone, website, rating, category, hours) as JSON for local lead lists; paid per result.
+- [RestoSignals](https://restosignals.com) - US restaurants and bars 1-6 months before they open, built from public liquor-license, food-permit and business filings and scored 0-100, with owner contact from the filings, for teams that sell to new restaurants; REST API and remote MCP server, free tier includes 100 credits at signup.
 
 ## Analytics & Data
 

@@ -49,6 +49,7 @@
 - [PageSpeed Insights](https://pagespeed.web.dev) - Lab and field data for Core Web Vitals and page speed.
 - [Sitebulb](https://www.sitebulb.com) - Desktop crawler with visual technical SEO audits.
 - [Sitewalk for ChatGPT](https://sitewalkseo.com/) - Technical SEO audit and monitoring in ChatGPT that ranks what to fix first.
+- [Indexa](https://indexa.richexplorer.com/) - Daily sitemap watcher that submits new and updated URLs through the Google Indexing API and IndexNow.
 
 ### Structured Data & Schema
 

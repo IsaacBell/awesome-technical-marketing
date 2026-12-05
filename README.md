@@ -120,6 +120,7 @@
 
 - [Abstract API](https://www.abstractapi.com) - Suite of data APIs for email, phone, and IP validation.
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.
+- [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) - Hosted OAuth connector for querying campaign spend and conversions across marketing sources connected to an Improvado workspace.
 
 ## Programmatic SEO
 

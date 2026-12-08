@@ -120,6 +120,7 @@
 
 - [Abstract API](https://www.abstractapi.com) - Suite of data APIs for email, phone, and IP validation.
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.
+- [PeopleSearch.im](https://peoplesearch.im/developers) - People search and work email API: plain-English B2B search, LinkedIn profile lookup and live-verified emails, also as a remote MCP server for AI agents.
 
 ## Programmatic SEO
 

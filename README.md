@@ -49,6 +49,7 @@
 - [PageSpeed Insights](https://pagespeed.web.dev) - Lab and field data for Core Web Vitals and page speed.
 - [Sitebulb](https://www.sitebulb.com) - Desktop crawler with visual technical SEO audits.
 - [Sitewalk for ChatGPT](https://sitewalkseo.com/) - Technical SEO audit and monitoring in ChatGPT that ranks what to fix first.
+- [sensai-gsc](https://github.com/sensai-academy/sensai-gsc) - Free MCP server and CLI by SensAI for read-only access to Google Search Console.
 
 ### Structured Data & Schema
 

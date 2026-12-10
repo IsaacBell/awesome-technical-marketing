@@ -49,6 +49,7 @@
 - [PageSpeed Insights](https://pagespeed.web.dev) - Lab and field data for Core Web Vitals and page speed.
 - [Sitebulb](https://www.sitebulb.com) - Desktop crawler with visual technical SEO audits.
 - [Sitewalk for ChatGPT](https://sitewalkseo.com/) - Technical SEO audit and monitoring in ChatGPT that ranks what to fix first.
+- [Meta Tag Preview](https://radarmakers.com/tools/meta-tag-preview) - Checks a page's canonical URL, title, description and robots tags and previews draft search metadata.
 
 ### Structured Data & Schema
 

@@ -102,6 +102,7 @@
 - [Google Analytics 4](https://analytics.google.com) - Google's event-based analytics platform for websites and apps.
 - [Matomo](https://matomo.org) - Open-source web analytics platform you can self-host.
 - [Simple Analytics](https://simpleanalytics.com) - Privacy-first analytics with clean dashboards.
+- [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) - EU-hosted website analytics with cookieless page views, custom events, and conversion goals.
 
 ### Session Replay & Behavior
 

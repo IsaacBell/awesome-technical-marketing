@@ -92,6 +92,7 @@
 - [Leadsets GTM Skills](https://github.com/leadsets/leadsets-skills) - Open-source (MIT) agent skills for building prospect lists, enriching and verifying contacts, and researching accounts with Unlimited B2B Contact Data; free 1,000-record tier, paid plans from $29/mo (fair-use rate limits apply).
 - [LinkedIn People Search API](https://apify.com/johnvc/linkedin-people-search-api) - Hosted Apify API that searches public LinkedIn profiles by name, job title, company, school or location and returns them as JSON; paid per result.
 - [Google Maps Places Scraper](https://apify.com/johnvc/google-maps-places-api) - Hosted Apify scraper that pulls Google Maps business listings (name, address, phone, website, rating, category, hours) as JSON for local lead lists; paid per result.
+- [SeedTopic](https://seedtopic.com/en/features/reddit-marketing-api) - Self-serve Reddit marketing platform and OpenAPI 3.1 REST API (`/api/client/v1`) for subreddit rule pre-checks (`GET /boards`, `POST /order-previews`), scheduled posting, comments, OP replies, logged-out visibility verification, and 24h/48h/72h post view screenshots; includes free real-time Reddit brand diagnosis and pay-as-you-go credit packs (no monthly subscription).
 
 ## Analytics & Data
 

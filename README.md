@@ -137,6 +137,7 @@
 - [Mydentify AI Crawler Access Checker](https://mydentify.com/tools/ai-crawler-access-checker) - Free hosted checker compares documented OpenAI and Anthropic crawler rules with robots.txt, page directives, and HTTP responses; its separate CLI is MIT-licensed ([source](https://github.com/mitdralla/mydentify-ai-crawler-access-checker)).
 - [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API) - Hosted Apify API that returns the Google AI Overview text and its cited sources for a query as JSON.
 - [https://github.com/squirrelscan/squirrelscan](squirrelscan) - Open source tool that audits websites for SEO, performance, security, accessibility, agent experience and other issues.
+- [MentionsAPI](https://mentionsapi.com) - API that checks whether ChatGPT, Claude, Gemini, Perplexity and Google AI Overviews mention a brand, with rank, sentiment and cited URLs per answer; also a hosted MCP server.
 
 ## Learning Resources
 

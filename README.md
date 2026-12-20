@@ -63,6 +63,7 @@
 - [Jasper](https://www.jasper.ai) - AI writing assistant for marketing copy and campaigns.
 - [Copy.ai](https://www.copy.ai) - AI copywriting for ads, emails, and landing pages.
 
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 - [WarmQuant](https://warmquant.com/) - AI-assisted English drafting with configurable author voice, target readers, and editable saved drafts.
 - [WeWorkBuddy](https://weworkbuddy.com/) - Topic research for AI creators with traceable source links, timestamped observations, and niche assessments.
 

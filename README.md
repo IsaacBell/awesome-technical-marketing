@@ -120,6 +120,7 @@
 
 - [Abstract API](https://www.abstractapi.com) - Suite of data APIs for email, phone, and IP validation.
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.
+- [Firmable API GTM Starter Kit](https://github.com/Firmable/firmable-api-gtm-starter-kit) - Open-source (MIT) recipes in Python and TypeScript for the Firmable API: company, people, tech and AI adoption data.
 
 ## Programmatic SEO
 

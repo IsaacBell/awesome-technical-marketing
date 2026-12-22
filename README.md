@@ -32,6 +32,7 @@
 - [Ahrefs](https://ahrefs.com) - SEO toolset for backlink analysis, keyword research, and site audits.
 - [Moz](https://moz.com) - SEO software with domain authority and link research.
 - [Vaneform](https://vaneform.com/) - Free website traffic checker: look up monthly visitors, traffic trends and visitor sources for any domain.
+- [Karma.Domains](https://karma.domains/) - Search engine for expired and deleted domains across 81 domain lists from 62 platforms, with domain history, backlink and SEO metric checks.
 
 ### Keyword & Content Optimization
 

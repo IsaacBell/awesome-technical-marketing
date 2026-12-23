@@ -120,6 +120,7 @@
 
 - [Abstract API](https://www.abstractapi.com) - Suite of data APIs for email, phone, and IP validation.
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.
+- [Plainprobe Company Enrichment](https://apify.com/plainprobe/company-enrichment-by-domain) - Hosted Apify API that turns a list of company domains into JSON rows with firmographics, public business contacts, email provider and tech stack, with optional checks against official company registries; paid per enriched company.
 
 ## Programmatic SEO
 

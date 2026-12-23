@@ -78,6 +78,7 @@
 
 - [Hunter.io](https://hunter.io) - Email finding and verification service; free tier includes 50 lookups per month.
 - [Apollo.io](https://www.apollo.io) - All-in-one sales intelligence and engagement platform; free tier includes 100 exports per month.
+- [Autotouch AI](https://www.autotouch.ai) - AI-first B2B sales engagement platform with Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), 2-way Attio/HubSpot sync, and hosted MCP; free trial includes 50 credits and an interactive demo.
 - [Snov.io](https://snov.io) - Email finder, verifier, and cold outreach automation; free tier includes 50 credits per month.
 - [Lusha](https://www.lusha.com) - B2B contact data and enrichment platform; free tier includes 40 credits per month.
 - [ProxyCurl](https://proxycurl.com) - LinkedIn API for people and company data enrichment; paid tier starts at $10 per month.

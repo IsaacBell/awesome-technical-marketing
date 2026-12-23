@@ -120,6 +120,7 @@
 
 - [Abstract API](https://www.abstractapi.com) - Suite of data APIs for email, phone, and IP validation.
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.
+- [RedCopilot](https://redcopilot.certifiedkarma.com/) - Recent Reddit data in an AI chat or a hosted MCP server: trending posts, keyword thread search and subreddit activity; free web chat tier with a daily limit.
 
 ## Programmatic SEO
 

@@ -135,6 +135,7 @@
 - [LogNorm](https://lognorm.com) - Growth platform that ranks SEO and GEO fixes and hands them to Claude Code, Codex and Cursor over MCP; tracks answers in ChatGPT, Gemini and Google AI Overviews.
 - [OneLence](https://onelence.com) - Marketing analytics with AI search visibility (GEO/AEO): shows AI crawler activity, visitors arriving from AI assistants and, with an add-on, which brands and pages AI answers name and cite, alongside Search Console, paid and affiliate opportunities.
 - [Mydentify AI Crawler Access Checker](https://mydentify.com/tools/ai-crawler-access-checker) - Free hosted checker compares documented OpenAI and Anthropic crawler rules with robots.txt, page directives, and HTTP responses; its separate CLI is MIT-licensed ([source](https://github.com/mitdralla/mydentify-ai-crawler-access-checker)).
+- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-isaacbell&utm_medium=github&utm_campaign=staila) - Free hosted check that puts five buyer questions to ChatGPT, Gemini and Claude and shows whether your brand is named and which brands are named instead.
 - [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API) - Hosted Apify API that returns the Google AI Overview text and its cited sources for a query as JSON.
 - [https://github.com/squirrelscan/squirrelscan](squirrelscan) - Open source tool that audits websites for SEO, performance, security, accessibility, agent experience and other issues.
 

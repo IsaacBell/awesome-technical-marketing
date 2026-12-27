@@ -94,7 +94,6 @@
 - [Google Maps Places Scraper](https://apify.com/johnvc/google-maps-places-api) - Hosted Apify scraper that pulls Google Maps business listings (name, address, phone, website, rating, category, hours) as JSON for local lead lists; paid per result.
 - [DafTipul Store Leads and B2B Enrichment](https://github.com/omeir831/appify-gtm) - Hosted Apify Actors that find live Shopify and WooCommerce stores by niche with public contacts, and enrich domain lists with public emails, MX/SPF/DMARC checks and tech stack; pay per result.
 
-
 ## Analytics & Data
 
 ### Web Analytics

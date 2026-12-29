@@ -120,6 +120,7 @@
 
 - [Abstract API](https://www.abstractapi.com) - Suite of data APIs for email, phone, and IP validation.
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.
+- [SocialScrape](https://socialscrape.dev) - Social media data API and MCP server: profiles, posts, comments and ad libraries from 29 platforms in one JSON format; 100 free credits, then paid.
 
 ## Programmatic SEO
 

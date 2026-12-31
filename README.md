@@ -33,6 +33,8 @@
 - [Moz](https://moz.com) - SEO software with domain authority and link research.
 - [Vaneform](https://vaneform.com/) - Free website traffic checker: look up monthly visitors, traffic trends and visitor sources for any domain.
 
+- [Rookzo](https://rookzo.com) — AI marketing workspace that runs SEO, social media, and ads through Claude and ChatGPT, with human approval before publishing.
+
 ### Keyword & Content Optimization
 
 - [Clearscope](https://www.clearscope.io) - AI-powered content optimization that aligns articles with what ranks.

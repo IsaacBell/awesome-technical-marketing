@@ -120,6 +120,7 @@
 
 - [Abstract API](https://www.abstractapi.com) - Suite of data APIs for email, phone, and IP validation.
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.
+- [ScrapingRabbit](https://scrapingrabbit.com) - Web data API for marketing research: ads that competitors run on Google, Meta and LinkedIn, search results, Google Maps businesses, and social media posts and comments as JSON; 1,000 free credits at signup, paid plans from $19 per month.
 
 ## Programmatic SEO
 
